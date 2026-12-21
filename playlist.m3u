@@ -5,7 +5,7 @@ https://s10host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60
 https://d368vp0qqzvkid.cloudfront.net/11603/88889713/hls/master.m3u8?ads.xumo_channelId=88889713a&ads.xumo_ifaType=&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS
 #EXTINF:-1 tvg-id="FOX.branden" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Fox_Networks_Group_US_logo.svg/960px-Fox_Networks_Group_US_logo.svg.png" group-title="OTA Major Networks",FOX TAMPA BAY
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="TheCW.us" group-title="OTA Major Networks",The CW
+#EXTINF:-1 tvg-id="TheCW.us" group-title="OTA Major Networks",THE CW
 https://d1sknsnbkyvie.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="PBShistory.us" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/PBS_logo.png" group-title="OTA Major Networks",PBS History
 https://amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv/playlist/amg02333-pbsdistributionfast-pbshistory-samsungau/playlist.m3u8
@@ -275,5 +275,5 @@ https://jmp2.uk/plu-61b3b8c645b45d0007a9bb8d.m3u8
 https://amg26269-dogtv-amg26269c2-stirr-us-8504.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CarsTV.us@SD" tvg-logo="https://i.imgur.com/JLSHiTp.png",Cars TV
 https://a-cdn.klowdtv.com/live2/carstv_720p/playlist.m3u8
-#EXTINF:-1,USA Network
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d7/USA_Network_logo_%282016%29.svg",USA Network
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
