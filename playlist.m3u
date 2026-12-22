@@ -89,8 +89,6 @@ https://f9c83dfd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VmlkYW
 http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
 #EXTINF:-1 tvg-id="Showtime.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Showtime.svg/960px-Showtime.svg.png" group-title="Premium Cable",Showtime
 http://4.30.180.36:8420/showtime/mono.m3u8?token=test
-#EXTINF:-1 tvg-id="StarzComedy.us" tvg-logo="http://starz.mediaroom.com/file.php/14330/February_ELECTRONIC_PRESS_GUIDE_FNL.pdf" group-title="Premium Cable",Starz Comedy
-http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
 #EXTINF:-1 tvg-id="StarzKidsFamily.us" tvg-logo="https://i.imgur.com/eE9FzEP.png" group-title="Premium Cable",Starz Kids & Family
 http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
 #EXTINF:-1 tvg-id="CNBC.us" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/CNBC_2025.svg?width=640" group-title="News & Weather",CNBC
