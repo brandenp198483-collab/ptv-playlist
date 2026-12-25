@@ -35,8 +35,10 @@ https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/playlist.m3u8
 https://fast-channels.sinclairstoryline.com/TBD/index.m3u8
 #EXTINF:-1 tvg-id="MeTVToons.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png" group-title="OTA Digital Multicast",MeTV Toons
 https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
-#EXTINF:-1 tvg-id="AMC.us" tvg-logo="https://brandenp198483-collab.github.io/branden-tv/logos/amc.png" group-title="Entertainment",AMC
+#EXTINF:-1 tvg-id="AMC.us" tvg-logo="https://i.imgur.com/QJtwJoS.png" group-title="Entertainment",Stories By AMC
 https://amc-amcpresents-1-us.tablo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AMC.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/34/AMC_logo_2019.svg" group-title="Entertainment",AMC
+https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8
 #EXTINF:-1 tvg-id="BET.us" tvg-logo="https://i.imgur.com/oafsrlo.png" group-title="Entertainment",BET
 http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8
 #EXTINF:-1 tvg-id="Bravo.us" tvg-logo="https://i.imgur.com/JmTIRLF.png" group-title="Entertainment",Bravo
